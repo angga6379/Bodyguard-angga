@@ -1,0 +1,17 @@
+{
+  "name": "bodyguard-angga",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0",
+    "axios": "^1.6.8",
+    "dotenv": "^16.4.5",
+    "ffmpeg-static": "^5.2.0",
+    "fluent-ffmpeg": "^2.1.2",
+    "node-cron": "^3.0.3",
+    "pino": "^9.0.0"
+  }
+}
